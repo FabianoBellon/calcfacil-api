@@ -1,0 +1,602 @@
+Página 1 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       18/10/2023 07:55:58
+Identificação do Filiado
+NIT:   114.61515.22-4                          CPF:   014.634.939-32              Nome:              FABIANO BELLON
+Data de nascimento:          15/03/1975                                           Nome da mãe:                  SUELI MARIA BELLON
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+1     123.41196.40-5    78.095.023/0001-14        EMPRESA HOTELEIRA RAFAGNIN ANDREOLA LTDA                                            Empregado ou Agente         19/01/1990   02/06/1991     06/1991
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+01/1990                553,89                                     02/1990                     2.165,92                                       03/1990               4.892,74
+04/1990               5.792,89                                    05/1990                     4.892,74                                       06/1990               9.106,62
+07/1990               10.640,85                                   08/1990                     9.192,95                                       09/1990               8.930,63
+10/1990               14.390,38                                   11/1990                     13.722,93                                      12/1990               23.999,91
+01/1991               22.464,63                                   02/1991                     19.979,00                                      03/1991               21.489,70
+04/1991               25.236,50                                   05/1991                     32.466,60                                      06/1991               70.903,60
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+2     123.41196.40-5    80.835.549/0001-35               MARIA DOMINGA BARUDI DE MATOS                                                Empregado ou Agente         15/10/1992   19/08/1993     08/1993
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+10/1992              504.850,33                                   11/1992              890.955,35                                            12/1992             1.197.479,09
+01/1993             1.249.999,60                                  02/1993             2.256.988,20                                           03/1993             2.256.989,19
+04/1993             3.065.996,93                                  05/1993             3.302.969,67                                           06/1993             5.983.994,01
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 2 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       18/10/2023 07:55:58
+Identificação do Filiado
+NIT:   114.61515.22-4                          CPF:   014.634.939-32              Nome:              FABIANO BELLON
+Data de nascimento:          15/03/1975                                           Nome da mãe:                  SUELI MARIA BELLON
+Relações Previdenciárias
+07/1993             5.983.996,45                                  08/1993                     15.665,97
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+3     123.41196.40-5    72.492.739/0001-79           ANTONIO TAKECHI HORIUCHI DESPACHANTE                                             Empregado ou Agente         01/07/1997   20/08/1997     08/1997
+ADUANEIROS LTDA.                                                                Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+07/1997                285,99                                     08/1997                      238,25
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+4     123.41196.40-5    01.091.170/0001-91          FOZ SOFT PROCESSAMENTO DE DADOS LTDA                                              Empregado ou Agente         01/09/1997   25/03/1998     03/1998
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+09/1997                249,99                                     10/1997                      249,99                                        11/1997                249,99
+12/1997                249,99
+01/1998                249,99                                     02/1998                      249,99                                        03/1998                402,75
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 3 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                          18/10/2023 07:55:58
+Identificação do Filiado
+NIT:   114.61515.22-4                            CPF:   014.634.939-32         Nome:                 FABIANO BELLON
+Data de nascimento:          15/03/1975                                        Nome da mãe:                   SUELI MARIA BELLON
+Relações Previdenciárias
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+5              114.61515.22-4                       EMPRESÁRIO / EMPREGADOR                             Empresário / Empregador                01/02/1999       30/06/1999
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+02/1999       30/03/1999          26,00              130,00                                               03/1999        29/04/1999             26,00              130,00
+04/1999       24/05/1999          26,00              130,00                                               05/1999        30/06/1999             27,20              136,00
+06/1999       16/08/1999          27,19              135,95
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+6              114.61515.22-4                       EMPRESÁRIO / EMPREGADOR                             Empresário / Empregador                01/08/1999       30/09/1999
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+08/1999       09/09/1999          27,20              136,00                                               09/1999        15/10/1999             27,20              136,00
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+7              114.61515.22-4                             RECOLHIMENTO                                   Contribuinte Individual               01/02/2000       29/02/2000
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+02/2000       15/03/2000          27,20              136,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 4 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                      18/10/2023 07:55:58
+Identificação do Filiado
+NIT:   114.61515.22-4                            CPF:   014.634.939-32             Nome:             FABIANO BELLON
+Data de nascimento:          15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+8     123.41196.40-5    76.578.137/0045-00          PROV BRAS DA CONGREG IRMAS FILHAS CAR S                                           Empregado ou Agente         03/04/2000   22/12/2000     12/2000
+VICENTE PAULO                                                                Público
+Remunerações
+Competência           Remuneração            Indicadores           Competência           Remuneração                Indicadores          Competência               Remuneração            Indicadores
+04/2000                280,15                                      05/2000                     327,32                                        06/2000                327,42
+07/2000                413,22                                      08/2000                     378,20                                        09/2000                378,20
+10/2000                378,20                                      11/2000                     378,20                                        12/2000                210,11
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+9     114.61515.22-4                              AGRUPAMENTO DE CONTRATANTES/COOPERATIVAS                                            Contribuinte Individual     01/06/2004   30/04/2015
+Indicadores:  IREM-INDPEND
+Remunerações
+Competência                 Contrat.               Estabelecimento                   Tomador                       Forma Prestação Serviço               Remuneração                 Indicadores
+06/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+07/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+08/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+09/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+10/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+11/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+12/2004          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 5 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+01/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+02/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+03/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+04/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       260,00
+05/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+06/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+07/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+08/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+09/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+10/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+11/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00                    PREM-EXT
+12/2005          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00                    PREM-EXT
+01/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+02/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+03/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       300,00
+04/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+05/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+06/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+07/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+08/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+09/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+10/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+11/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 6 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+12/2006          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+01/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+02/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+03/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       350,00
+04/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+05/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+06/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+07/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+08/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+09/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+10/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+11/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+12/2007          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+01/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+02/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       380,00
+03/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+04/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+05/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+06/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+07/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+08/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+09/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+10/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 7 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+11/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+12/2008          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+01/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       415,00
+02/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+03/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+04/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+05/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+06/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+07/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+08/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+09/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+10/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+11/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+12/2009          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       465,00
+01/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+02/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+03/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+04/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+05/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+06/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+07/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+08/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+09/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 8 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+10/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+11/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       510,00
+12/2010          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.020,00
+01/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                       540,00
+02/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.080,00
+03/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.090,00
+04/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.090,00
+05/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.090,00
+06/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.090,00
+07/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.090,00
+08/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      1.090,00
+09/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2011          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 9 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+09/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2012          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2013          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 10 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:   114.61515.22-4                            CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:          15/03/1975                                           Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+08/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2014          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2015          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2015          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2015          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2015          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2009          07.896.486/0001-37            07.896.486/0001-37                                                    Não Cooperado                       168,46
+Seq.                   NIT                                 Origem do Vínculo                              Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+10              114.61515.22-4                             RECOLHIMENTO                                   Contribuinte Individual               01/05/2014       31/05/2014
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição         Indicadores                  Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+05/2014        16/05/2014        159,28              796,40
+Seq.                   NIT                                 Origem do Vínculo                              Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+11              114.61515.22-4                             RECOLHIMENTO                                   Contribuinte Individual               01/05/2015       31/07/2016           IREC-INDPEND
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição         Indicadores                  Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+05/2015        15/06/2015         86,68              788,00               IREC-LC123                      06/2015        23/07/2015             86,68              788,00               IREC-LC123
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 11 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:   114.61515.22-4                            CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:          15/03/1975                                           Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+07/2015        27/08/2015         86,68               788,00               IREC-LC123                     08/2015        24/09/2015             86,68              788,00               IREC-LC123
+09/2015        28/10/2015         86,68               788,00               IREC-LC123                     10/2015        16/11/2015            110,00              788,00               IREC-LC123
+11/2015        21/12/2015         86,68               788,00               IREC-LC123                     12/2015        14/01/2016             88,00              788,00               IREC-LC123
+01/2016        15/02/2016         96,80               880,00               IREC-LC123                     02/2016        24/03/2016             96,80              880,00               IREC-LC123
+03/2016        26/04/2016         96,80               880,00               IREC-LC123                     04/2016        15/06/2016             96,80              880,00               IREC-LC123
+05/2016        15/06/2016         96,80               880,00               IREC-LC123                     06/2016        15/07/2016             96,80              880,00               IREC-LC123
+07/2016        19/08/2016         96,80               880,00               IREC-LC123
+Seq.                   NIT                                 Origem do Vínculo                              Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+12               114.61515.22-4                             RECOLHIMENTO                                  Contribuinte Individual               01/08/2016       31/08/2016
+Contribuições
+Competência       Data Pgto.    Contribuição     Salário Contribuição        Indicadores                  Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+08/2016        20/09/2016         96,80               484,00
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+13     114.61515.22-4                              AGRUPAMENTO DE CONTRATANTES/COOPERATIVAS                                            Contribuinte Individual     01/08/2016   30/09/2023
+Indicadores:  IREM-INDPEND
+Remunerações
+Competência                 Contrat.               Estabelecimento                   Tomador                       Forma Prestação Serviço               Remuneração                 Indicadores
+08/2016          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2016          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2016          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 12 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+11/2016          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2016          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2017          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 13 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+10/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2018          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2019          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00            PREM-EXT, PREM-BLOQ-
+EC103
+01/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00            PREM-EXT, PREM-BLOQ-
+EC103
+04/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 14 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+08/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2020          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00            PREM-EXT, PREM-BLOQ-
+EC103
+08/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2021          02.644.389/0001-33            02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2021              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2021              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2021              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 15 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+06/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+10/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+11/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2022              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+01/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+02/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+03/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+04/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+05/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+06/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+07/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+08/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+09/2023              02.644.389                02.644.389/0001-33                                                    Não Cooperado                      2.180,00
+12/2018          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       954,00
+01/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+02/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+03/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+04/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+05/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+06/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 16 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+07/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+08/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+09/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+10/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+11/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00
+12/2019          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                       998,00             PREM-EXT, PREM-BLOQ-
+EC103
+01/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.039,00
+02/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.039,00
+03/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00            PREM-EXT, PREM-BLOQ-
+EC103
+04/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+05/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+06/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+07/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+08/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+09/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+10/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+11/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+12/2020          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+01/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.045,00
+03/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+04/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+05/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 17 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                             CPF:   014.634.939-32            Nome:              FABIANO BELLON
+Data de nascimento:         15/03/1975                                            Nome da mãe:                SUELI MARIA BELLON
+Relações Previdenciárias
+06/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+08/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+09/2021          31.695.710/0001-07            31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+10/2021              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+12/2021              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.100,00
+01/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+02/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+03/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+04/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+05/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+06/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+07/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+08/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+09/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+10/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+11/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+12/2022              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.212,00
+01/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+02/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+03/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+04/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+05/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+06/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 18 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                        18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                            CPF:     014.634.939-32           Nome:              FABIANO BELLON
+Data de nascimento:          15/03/1975                                           Nome da mãe:                  SUELI MARIA BELLON
+Relações Previdenciárias
+07/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+08/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.302,00
+09/2023              31.695.710                31.695.710/0001-07                                                    Não Cooperado                      1.320,00
+Valores Consolidados por Ano Civil
+Ano            Jan           Fev             Mar          Abr               Mai                  Jun           Jul          Ago                  Set           Out            Nov           Dez
+2019                                                                                                                                                                         3.178,00       0,00
+2020          3.219,00      3.219,00         0,00        3.225,00         3.225,00              3.225,00      3.225,00      3.225,00            3.225,00      3.225,00       3.225,00      3.225,00
+2021          3.225,00      2.180,00       3.280,00      3.280,00         3.280,00              3.280,00       0,00         3.280,00            3.280,00      3.280,00       2.180,00      3.280,00
+2022          3.392,00      3.392,00       3.392,00      3.392,00         3.392,00              3.392,00      3.392,00      3.392,00            3.392,00      3.392,00       3.392,00      3.392,00
+2023          3.482,00      3.482,00       3.482,00      3.482,00         3.482,00              3.482,00      3.482,00      3.482,00            3.500,00
+Legenda de Indicadores
+Indicador            Descrição                                                                          Indicador           Descrição
+IREC-INDPEND           Recolhimentos com indicadores/pendências                                          IREC-LC123             Recolhimento no Plano Simplificado de Previdência
+Social (LC 123/2006)
+IREM-INDPEND           Remunerações com indicadores/pendências                                       PREM-BLOQ-EC103            Pendência de bloqueio de remuneração/contribuição
+para ajuste entre competências.
+PREM-EXT             Remuneração informada fora do prazo, passível de
+comprovação
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 19 de 19
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                                         18/10/2023 07:55:58
+Identificação do Filiado
+NIT:  114.61515.22-4                    CPF:   014.634.939-32      Nome:                             FABIANO BELLON
+Data de nascimento:      15/03/1975                                Nome da mãe:                               SUELI MARIA BELLON
+Você pode conferir a autenticidade do documento em
+https://meu.inss.gov.br/central/#/autenticidade
+com o código 2310186T6AG22I2IAAO192
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
