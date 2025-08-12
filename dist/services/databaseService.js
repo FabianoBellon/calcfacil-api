@@ -13,7 +13,7 @@ exports.obterIndicesPorTipo = obterIndicesPorTipo;
 exports.obterIndiceComValores = obterIndiceComValores;
 exports.gerarInsertFirebird = gerarInsertFirebird;
 exports.gerarInsertsParaIndices = gerarInsertsParaIndices;
-const db_js_1 = __importDefault(require("../db.js"));
+const db_js_1 = __importDefault(require("../config/db.js"));
 async function inserirOuBuscarIndice(nome, tipo) {
     const { rows } = await db_js_1.default.query(`SELECT id FROM indices_scrap WHERE nome = $1`, [nome]);
     if (rows.length > 0) {

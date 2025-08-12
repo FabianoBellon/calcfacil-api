@@ -1,0 +1,172 @@
+Página 1 de 6
+INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                 19/06/2019 09:21:45
+Identificação do Filiado
+NIT:  122.76638.51-8                              CPF:  843.845.499-20              Nome:  JOSE PAULO FRANCO GASQUES
+Data de nascimento: 19/08/1970                                                      Nome da mãe:        TEREZINHA FRANCO GASQUES
+Relações Previdenciárias
+Seq.          NIT             Código Emp.        Origem do Vínculo                                    Data Início      Data Fim       Tipo Filiado no Vínculo       Últ. Remun.        Indicadores
+1     122.76638.51-8     77.751.998/0001-90    TRANSPORTES URBANOS BALAN LTDA                       01/05/1986      11/06/1986            Empregado
+Seq.          NIT             Código Emp.        Origem do Vínculo                                    Data Início      Data Fim       Tipo Filiado no Vínculo       Últ. Remun.        Indicadores
+2     122.76638.51-8     77.751.998/0001-90    TRANSPORTES URBANOS BALAN LTDA                       24/12/1986      23/03/1987            Empregado                 03/1987
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração             Indicadores          Competência           Remuneração              Indicadores
+01/1987               1.386,00                                    02/1987               1.386,00                                     03/1987                 1.992,99
+Seq.          NIT             Código Emp.        Origem do Vínculo                                    Data Início      Data Fim       Tipo Filiado no Vínculo       Últ. Remun.        Indicadores
+3     122.76638.51-8     77.751.998/0001-90    TRANSPORTES URBANOS BALAN LTDA                       01/09/1988      04/02/1989            Empregado                 02/1989
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração             Indicadores          Competência           Remuneração              Indicadores
+09/1988               30.029,94                                   10/1988               36.036,02                                    11/1988                 44.000,05
+12/1988               72.800,11                                   01/1989                 91,99                                      02/1989                   12,00
+Seq.          NIT             Código Emp.        Origem do Vínculo                                    Data Início      Data Fim       Tipo Filiado no Vínculo       Últ. Remun.        Indicadores
+4     122.76638.51-8     80.776.420/0001-01    BURU-COMERCIO DE AUTO PECAS LTDA                     01/04/1991      03/08/1994            Empregado                 08/1994
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração             Indicadores          Competência           Remuneração              Indicadores
+04/1991               24.157,00                                   05/1991               39.130,60                                    06/1991                 39.130,60
+07/1991               46.129,50                                   08/1991               49.130,00                                    09/1991                 64.999,20
+10/1991               75.150,60                                   11/1991               81.996,60                                    12/1991                123.996,60
+01/1992               96.037,33                                   02/1992              223.997,46                                    03/1992                240.285,39
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, conforme art. 19, § 3° do Decreto 3.048/99.
+Página 2 de 6
+INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                  19/06/2019 09:21:45
+Identificação do Filiado
+NIT:  122.76638.51-8                              CPF:  843.845.499-20              Nome:  JOSE PAULO FRANCO GASQUES
+Data de nascimento: 19/08/1970                                                      Nome da mãe:  TEREZINHA FRANCO GASQUES
+Relações Previdenciárias
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração            Indicadores          Competência           Remuneração               Indicadores
+04/1992              381.364,23                                   05/1992              286.005,00                                   06/1992                 449.995,00
+07/1992              449.995,00                                   08/1992              555.749,00                                   09/1992                 555.711,34
+10/1992             1.006.985,29                                  11/1992             1.006.985,29                                  12/1992                 1.353.404,11
+01/1993             1.352.994,75                                  02/1993             2.547.988,57                                  03/1993                 2.547.997,45
+04/1993             3.461.996,53                                  05/1993             3.461.990,53                                  06/1993                 6.884.969,09
+07/1993             6.884.999,22                                  08/1993               9.664,96                                    09/1993                  11.812,97
+10/1993               21.272,98                                   11/1993               26.574,85                                   12/1993                  33.189,81
+01/1994               42.267,83                                   02/1994               76.441,19                                   03/1994                   119,88
+04/1994                119,88                                     05/1994                159,84                                     06/1994                   119,88
+07/1994                127,14                                     08/1994                825,51
+Seq.          NIT             Código Emp.        Origem do Vínculo                                   Data Início      Data Fim       Tipo Filiado no Vínculo        Últ. Remun.        Indicadores
+5     122.76638.51-8     77.758.308/0001-25    VIACAO CIDADE VERDE LTDA                            05/03/1996                            Empregado                  08/2002
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração            Indicadores          Competência           Remuneração               Indicadores
+03/1996                555,00                                     04/1996                559,37                                     05/1996                   584,25
+06/1996                600,75                                     07/1996                668,00                                     08/1996                   693,11
+09/1996                850,99                                     10/1996               1.064,36                                    11/1996                   860,50
+12/1996                796,11                                     01/1997                752,37                                     02/1997                   786,61
+03/1997               1.117,50                                    04/1997               1.069,75                                    05/1997                   861,24
+06/1997                945,62                                     07/1997                892,50                                     08/1997                   990,36
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, conforme art. 19, § 3° do Decreto 3.048/99.
+Página 3 de 6
+INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                 19/06/2019 09:21:45
+Identificação do Filiado
+NIT: 122.76638.51-8                             CPF:  843.845.499-20               Nome:   JOSE PAULO FRANCO GASQUES
+Data de nascimento: 19/08/1970                                                     Nome da mãe:   TEREZINHA FRANCO GASQUES
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração            Indicadores          Competência           Remuneração               Indicadores
+09/1997                936,62                                     10/1997               1.014,36                                   11/1997                    939,75
+12/1997               1.004,75                                    01/1998                908,25                                    02/1998                    972,24
+03/1998                914,75                                     04/1998               1.003,11                                   05/1998                    953,75
+06/1998               1.077,87                                    07/1998               1.022,62                                   08/1998                   1.068,25
+09/1998               1.467,87                                    10/1998               1.224,75                                   11/1998                   1.079,62
+12/1998               1.032,50                                    01/1999                943,75                                    02/1999                    994,26
+03/1999               1.015,50                                    04/1999               1.165,00                                   05/1999                   1.387,23
+06/1999               1.133,69                                    07/1999               1.072,91                                   08/1999                   1.122,59
+09/1999                814,79                                     10/1999               1.038,50                                   11/1999                   1.031,25
+12/1999               1.072,90                                    01/2000               1.063,86                                   02/2000                   1.003,75
+03/2000               1.022,68                                    04/2000                662,50                                    05/2000                    991,10
+06/2000                922,83                                     07/2000               1.357,57                                   08/2000                    879,16
+09/2000                866,24                                     10/2000                874,00                                    11/2000                    960,93
+12/2000                886,22                                     01/2001                802,16                                    02/2001                    957,33
+03/2001               1.038,11                                    04/2001                966,78                                    05/2001                   1.298,91
+06/2001               1.087,50                                    07/2001               1.012,62                                   08/2001                   1.038,55
+09/2001                978,75                                     10/2001               1.025,59                                   11/2001                    965,70
+12/2001                973,87                                     01/2002                962,92                                    02/2002                    955,99
+03/2002                962,20                                     04/2002               1.036,61                                   05/2002                   1.330,83
+06/2002               1.026,60                                    07/2002               1.032,31                                   08/2002                    174,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, conforme art. 19, § 3° do Decreto 3.048/99.
+Página 4 de 6
+INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                 19/06/2019 09:21:45
+Identificação do Filiado
+NIT:  122.76638.51-8                              CPF:  843.845.499-20             Nome:   JOSE PAULO FRANCO GASQUES
+Data de nascimento: 19/08/1970                                                     Nome da mãe:   TEREZINHA FRANCO GASQUES
+Relações Previdenciárias
+Seq.          NIT             Código Emp.       Origem do Vínculo                                    Data Início      Data Fim       Tipo Filiado no Vínculo        Últ. Remun.       Indicadores
+6     122.76638.51-8     77.758.308/0001-25   VIACAO CIDADE VERDE LTDA                             01/02/2003                            Empregado                  03/2005
+Remunerações
+Competência            Remuneração           Indicadores          Competência           Remuneração             Indicadores          Competência           Remuneração              Indicadores
+02/2003                895,00                                     03/2003                895,00                                     04/2003                   895,00
+05/2003                895,00                                     06/2003               1.100,00                                    07/2003                  1.115,78
+08/2003               1.100,00                                    09/2003               1.100,00                                    10/2003                  1.100,00
+11/2003               1.100,00                                    12/2003               1.100,00                                    01/2004                  1.100,00
+02/2004               1.468,41                                    03/2004               1.111,87                                    04/2004                  1.100,00
+05/2004               1.100,00                                    06/2004               1.100,00                                    07/2004                  1.100,00
+08/2004               1.100,00                                    09/2004               1.100,00                                    10/2004                  1.063,34
+11/2004               1.026,67                                    12/2004               1.100,00                                    01/2005                  1.100,00
+02/2005               1.466,67                                    03/2005               1.123,66
+Seq.          NIT             Código Emp.       Origem do Vínculo                                    Data Início      Data Fim       Tipo Filiado no Vínculo        Últ. Remun.       Indicadores
+7     122.76638.51-8         77.758.308       VIACAO CIDADE VERDE LTDA                             01/09/2005                            Empregado                  07/2007
+Remunerações
+Competência            Remuneração           Indicadores          Competência           Remuneração             Indicadores          Competência           Remuneração              Indicadores
+09/2005               1.188,00                                    10/2005               1.238,43                                    11/2005                  1.256,06
+12/2005               1.001,57                                    01/2006               1.241,11                                    02/2006                  1.245,75
+03/2006               1.282,72                                    04/2006               1.188,00                                    05/2006                   990,01
+06/2006               1.188,00                                    07/2006               1.188,00                                    08/2006                  1.188,00
+09/2006               1.541,68                                    10/2006               1.223,64                                    11/2006                  1.223,64
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, conforme art. 19, § 3° do Decreto 3.048/99.
+Página 5 de 6
+INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                 19/06/2019 09:21:45
+Identificação do Filiado
+NIT:  122.76638.51-8                             CPF:  843.845.499-20               Nome:  JOSE PAULO FRANCO GASQUES
+Data de nascimento: 19/08/1970                                                      Nome da mãe:  TEREZINHA FRANCO GASQUES
+Relações Previdenciárias
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração            Indicadores          Competência            Remuneração             Indicadores
+12/2006               1.223,64                                    01/2007                1.223,64                                   02/2007                  1.223,64
+03/2007               1.223,64                                    04/2007                1.223,64                                   05/2007                  1.223,64
+06/2007               1.172,66                                    07/2007                1.223,64
+Seq.          NIT                  NB           Origem do Vínculo                                     Espécie                       Data Início      Data Fim                   Situação
+8     122.76638.51-8         5214058582       Benefício                            91 - AUXILIO DOENCA POR ACIDENTE DO            01/08/2007      26/09/2011                  CESSADO
+TRABALHO
+Seq.          NIT                  NB           Origem do Vínculo                                     Espécie                       Data Início      Data Fim                   Situação
+9     122.76638.51-8         5519311451       Benefício                             31 - AUXILIO DOENCA PREVIDENCIARIO            18/04/2012      12/04/2013                  CESSADO
+Seq.          NIT                  NB           Origem do Vínculo                                     Espécie                       Data Início      Data Fim                   Situação
+10     122.76638.51-8         6017437473       Benefício                             31 - AUXILIO DOENCA PREVIDENCIARIO            07/05/2013      31/05/2019                  CESSADO
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração            Indicadores          Competência            Remuneração             Indicadores
+04/2019               2.533,29                                    03/2019                2.923,03                                   02/2019                  2.923,03
+01/2019               2.923,03                                    12/2018                2.826,10                                   11/2018                  2.826,10
+10/2018               2.826,10                                    09/2018                2.826,10                                   08/2018                  2.826,10
+07/2018               2.826,10                                    06/2018                2.826,10                                   05/2018                  2.826,10
+04/2018               2.449,28                                    03/2018                2.826,10                                   02/2018                  2.826,10
+01/2018               2.826,10                                    12/2017                2.768,79                                   11/2017                  2.768,79
+10/2017               2.768,79                                    09/2017                2.768,79                                   08/2017                  2.584,20
+07/2017               2.768,79                                    06/2017                2.768,79                                   05/2017                  2.768,79
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, conforme art. 19, § 3° do Decreto 3.048/99.
+Página 6 de 6
+INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                 19/06/2019 09:21:45
+Identificação do Filiado
+NIT:  122.76638.51-8                             CPF:  843.845.499-20               Nome:  JOSE PAULO FRANCO GASQUES
+Data de nascimento: 19/08/1970                                                      Nome da mãe:  TEREZINHA FRANCO GASQUES
+Relações Previdenciárias
+Remunerações
+Competência            Remuneração           Indicadores           Competência           Remuneração            Indicadores          Competência            Remuneração             Indicadores
+04/2017               2.768,79                                    03/2017                2.768,79                                   02/2017                  2.768,79
+01/2017               2.768,79                                    12/2016                2.597,86
+Seq.          NIT                  NB           Origem do Vínculo                                     Espécie                       Data Início      Data Fim                   Situação
+11     122.76638.51-8         5493300881       Benefício                             31 - AUXILIO DOENCA PREVIDENCIARIO                                                      INDEFERIDO
+Você pode conferir a autenticidade do documento em
+https://meu.inss.gov.br/central/#/autenticidade
+com o código 190619QSOIOC90
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, conforme art. 19, § 3° do Decreto 3.048/99.

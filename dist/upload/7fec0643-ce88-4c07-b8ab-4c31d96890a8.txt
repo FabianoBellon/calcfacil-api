@@ -1,0 +1,428 @@
+Página 1 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                                 18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                           CPF:   095.080.821-00              Nome:             MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                            Nome da mãe:               CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+1     105.54429.48-6       Indeterminado               ESQUADRO INDUSTRIAL DE FERRO LTDA                                                       Empregado          05/06/1972   18/09/1972
+Indicadores:  ACNISVR
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+2     105.54429.48-6       Indeterminado             CARPAL SA COM DE AUTOMOVEIS E REPRES                                                      Empregado          02/05/1973   10/07/1974
+PATROCINIO
+Indicadores:  ACNISVR
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+3     105.54429.48-6       Indeterminado                              CICAL SA                                                                 Empregado          01/11/1974   05/05/1975
+Indicadores:  ACNISVR
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+4     105.54429.48-6    01.086.149/0001-06           SOCIEDADE ALGODOEIRA DE GOIANIA LTDA                                                      Empregado          14/05/1975   19/10/1976
+Indicadores:  ACNISVR
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+5     105.54429.48-6    33.081.712/0011-03                           SOTREQ S A                                                                Empregado          18/04/1977   05/01/1978
+Indicadores:  ACNISVR
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 2 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                      18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                          CPF:   095.080.821-00              Nome:              MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                           Nome da mãe:                  CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+6     105.54429.48-6    01.571.256/0001-11          TELECOMUNICACOES DE GOIAS SA TELEGOIAS                                                     Empregado          15/05/1978   23/01/1979
+Indicadores:  ACNISVR
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+7     105.54429.48-6    29.979.143/0007-64       INSTITUTO NAC DE ASSISTENCIA MEDICA DA PREVID                                                 Empregado          26/01/1979   11/12/1990     12/1994
+SOCIAL
+Indicadores:  ACNISVR, IREM-INDPEND
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+01/1982               29.467,05                                   02/1982                     29.467,05                                      03/1982               29.467,05
+04/1982               29.467,05                                   05/1982                     41.252,94                                      06/1982               61.879,08
+07/1982               41.252,94                                   08/1982                     41.252,94                                      09/1982               41.252,94
+10/1982               43.076,00                                   11/1982                     44.898,92                                      12/1982               65.524,93
+01/1983               60.306,03                                   02/1983                     60.306,03                                      03/1983               79.137,10
+04/1983               60.306,03                                   05/1983                     60.306,10                                      06/1983              117.595,04
+07/1983               78.396,92                                   08/1983                     78.396,92                                      09/1983               82.331,83
+10/1983               82.331,83                                   11/1983                     93.607,11                                      12/1983              145.568,03
+01/1984              145.898,18                                   02/1984              145.898,18                                            03/1984              145.898,18
+04/1984              145.898,18                                   05/1984              155.282,38                                            06/1984              232.923,09
+07/1984              246.834,81                                   08/1984              246.834,81                                            09/1984              258.035,31
+10/1984              164.853,25                                   11/1984              402.693,77                                            12/1984              624.743,24
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 3 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       18/05/2022 09:30:07
+Identificação do Filiado
+NIT:  113.33304.18-2                           CPF:   095.080.821-00              Nome:              MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:       30/06/1954                                              Nome da mãe:                  CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+01/1985              589.602,41                                   02/1985              589.602,41                                            03/1985              589.602,41
+04/1985              589.602,41                                   05/1985              665.440,51                                            06/1985              955.961,12
+07/1985             1.400.120,01                                  08/1985             1.284.640,63                                           09/1985             1.327.683,07
+10/1985             2.724.112,11                                  11/1985             1.759.038,00                                           12/1985             1.759.038,00
+01/1986             3.267.000,00                                  02/1986             3.268.998,00                                           03/1986               3.900,00
+04/1986               3.274,00                                    05/1986                     3.274,00                                       06/1986               4.911,99
+06/1987               9.105,99                                    07/1987                     8.685,00                                       08/1987               8.685,00
+09/1987               9.985,99                                    10/1987                     10.340,00                                      11/1987               18.945,99
+12/1987               16.918,99
+01/1988               39.910,99                                   02/1988                     42.656,00                                      03/1988               47.153,98
+04/1988               47.291,02                                   05/1988                     48.967,01                                      06/1988               53.243,99
+07/1988               60.043,02                                   08/1988                     76.404,98                                      09/1988               91.919,03
+10/1988              108.448,07                                   11/1988              177.611,07                                            12/1988              223.835,95
+01/1989                661,00                                     02/1989                      371,99                                        03/1989                371,99
+04/1989                371,99                                     05/1989                      482,00                                        06/1989                483,99
+07/1989               1.822,00                                    08/1989                     1.085,00                                       09/1989               1.450,99
+10/1989               2.049,00                                    11/1989                     4.771,99                                       12/1989               7.115,00
+01/1990               13.463,88                                   02/1990                     22.370,97                                      03/1990               52.903,89
+04/1990               58.189,76                                   05/1990                     55.546,64                                      06/1990               55.546,72
+07/1990               55.546,78                                   08/1990                     55.546,93                                      09/1990               55.546,65
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 4 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                          CPF:   095.080.821-00              Nome:              MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                           Nome da mãe:                  CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+10/1990               72.211,50                                   11/1990                     44.437,31                                      12/1990               44.437,71
+01/1991              130.705,59            PREM-FVIN              02/1991              130.705,18                 PREM-FVIN                  03/1991              155.194,70           PREM-FVIN
+04/1991              145.343,20            PREM-FVIN              05/1991              147.747,00                 PREM-FVIN                  06/1991              198.845,60           PREM-FVIN
+07/1991              172.094,40            PREM-FVIN              08/1991              315.132,40                 PREM-FVIN                  09/1991              226.732,80           PREM-FVIN
+10/1991              225.414,00            PREM-FVIN              12/1991              192.141,60                 PREM-FVIN
+01/1992              398.343,63            PREM-FVIN              02/1992              496.753,08                 PREM-FVIN                  03/1992              569.069,19           PREM-FVIN
+04/1992              739.785,15            PREM-FVIN              05/1992              882.050,00                 PREM-FVIN                  06/1992             1.024.328,00          PREM-FVIN
+07/1992             1.024.328,00           PREM-FVIN              08/1992             1.435.223,00                PREM-FVIN                  09/1992             2.940.904,62          PREM-FVIN
+11/1992             2.956.413,57           PREM-FVIN              12/1992             2.471.406,34                PREM-FVIN
+01/1993             6.799.993,36           PREM-FVIN              02/1993             8.874.992,21                PREM-FVIN                  03/1993            10.423.989,57          PREM-FVIN
+04/1993            10.423.989,57           PREM-FVIN              05/1993            19.283.971,70                PREM-FVIN                  06/1993            19.283.971,70          PREM-FVIN
+07/1993            25.776.965,67           PREM-FVIN              08/1993                     25.776,98           PREM-FVIN
+01/1994              217.408,54            PREM-FVIN              02/1994              235.615,17                 PREM-FVIN                  03/1994                371,24             PREM-FVIN
+04/1994                413,62              PREM-FVIN              05/1994                      426,59             PREM-FVIN                  06/1994                452,03             PREM-FVIN
+07/1994                453,80              PREM-FVIN              08/1994                      443,81             PREM-FVIN                  09/1994                534,69             PREM-FVIN
+10/1994                534,69              PREM-FVIN              11/1994                      534,69             PREM-FVIN                  12/1994                670,28             PREM-FVIN
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+8              113.33304.18-2                               AUTÔNOMO                                            Autônomo                       01/09/1996       30/11/1999           IREC-INDPEND
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 5 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                           18/05/2022 09:30:07
+Identificação do Filiado
+NIT:  113.33304.18-2                             CPF:   095.080.821-00         Nome:                 MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:       30/06/1954                                           Nome da mãe:                   CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+09/1996       17/09/1996          22,40              112,00                                               10/1996        07/11/1996             22,40              112,00
+11/1996       02/01/1997          20,18              100,90            PREC-MENOR-MIN                     12/1996        30/01/1997             20,18              100,90            PREC-MENOR-MIN
+01/1997       27/02/1997          22,40              112,00                                               02/1997        27/02/1997             22,40              112,00
+03/1997       04/04/1997          22,40              112,00                                               04/1997        28/04/1997             22,40              112,00
+05/1997       28/05/1997          24,00              120,00                                               06/1997        26/06/1997             24,00              120,00
+07/1997       30/07/1997          24,00              120,00                                               08/1997        28/08/1997             24,00              120,00
+09/1997       30/09/1997          24,00              120,00                                               10/1997        27/10/1997             24,00              120,00
+11/1997       28/11/1997          24,00              120,00                                               12/1997        29/12/1997             24,00              120,00
+01/1998       29/01/1998          24,00              120,00                                               02/1998        26/02/1998             24,00              120,00
+03/1998       30/03/1998          24,00              120,00                                               04/1998        30/04/1998             24,00              120,00
+05/1998       25/05/1998          26,00              130,00                                               06/1998        30/06/1998             26,00              130,00
+07/1998       28/07/1998          26,00              130,00                                               08/1998        31/08/1998             26,00              130,00
+09/1998       30/09/1998          26,00              130,00                                               10/1998        29/10/1998             26,00              130,00
+11/1998       30/11/1998          26,00              130,00                                               12/1998        24/12/1998             26,00              130,00
+01/1999       25/01/1999          26,00              130,00                                               02/1999        01/03/1999             26,00              130,00
+03/1999       31/03/1999          26,00              130,00                                               04/1999        30/04/1999             26,00              130,00
+05/1999       05/07/1999          27,20              136,00                                               06/1999        05/07/1999             27,20              136,00
+07/1999       10/09/1999          27,20              136,00                                               08/1999        15/09/1999             27,20              136,00
+09/1999       15/10/1999          27,20              136,00                                               10/1999        17/11/1999             27,20              136,00
+11/1999       15/12/1999          27,20              136,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 6 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                          18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                            CPF:   095.080.821-00         Nome:                 MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                        Nome da mãe:                   CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+9              113.33304.18-2                             RECOLHIMENTO                                   Contribuinte Individual               01/12/1999       30/04/2004           IREC-INDPEND
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+12/1999       31/01/2000          27,20              136,00
+01/2000       22/02/2000          27,20              136,00                                               02/2000        12/04/2000             27,20              136,00
+03/2000       24/04/2000          27,20              136,00                                               04/2000        17/05/2000             30,20              151,00
+05/2000       14/06/2000          30,20              151,00                                               06/2000        14/07/2000             30,20              151,00
+07/2000       15/08/2000          30,20              151,00                                               08/2000        15/09/2000             30,20              151,00
+09/2000       17/10/2000          30,20              151,00                                               10/2000        28/11/2000             30,20              151,00
+11/2000       31/01/2001          30,20              151,00                                               12/2000        31/01/2001             30,20              151,00
+01/2001       07/03/2001          30,20              151,00                                               02/2001        07/03/2001             60,40              302,00
+03/2001       02/04/2001          30,20              151,00                                               04/2001        14/05/2001             36,00              180,00
+05/2001       15/06/2001          36,00              180,00                                               06/2001        16/07/2001             36,00              180,00
+07/2001       17/08/2001          36,00              180,00                                               08/2001        14/09/2001             36,00              180,00
+09/2001       15/10/2001          36,00              180,00                                               10/2001        14/11/2001             36,00              180,00
+11/2001       14/12/2001          36,00              180,00                                               12/2001        14/01/2002             36,00              180,00
+01/2002       14/02/2002          36,00              180,00                                               02/2002        14/03/2002             36,00              180,00
+03/2002       15/04/2002          36,00              180,00                                               04/2002        14/05/2002             40,00              200,00
+05/2002       13/06/2002          40,00              200,00                                               06/2002        15/07/2002             40,00              200,00
+07/2002       14/08/2002          40,00              200,00                                               08/2002        13/09/2002             40,00              200,00
+09/2002       14/10/2002          40,00              200,00                                               10/2002        14/11/2002             40,00              200,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 7 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                          18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                            CPF:   095.080.821-00         Nome:                 MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                        Nome da mãe:                   CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+11/2002       16/12/2002          40,00              200,00                                               12/2002        15/01/2003             40,00              200,00
+01/2003       17/02/2003          40,00              200,00                                               02/2003        27/03/2003             40,00              200,00
+03/2003       15/04/2003          40,00              200,00                                               04/2003        19/05/2003             48,00              240,00
+05/2003       16/06/2003          48,00              240,00                                               06/2003        04/09/2003             48,00              240,00
+07/2003       04/09/2003          48,00              240,00                                               08/2003        22/12/2003             48,00              240,00
+09/2003       22/12/2003          48,00              240,00                                               10/2003        22/12/2003             48,00              240,00
+11/2003       22/12/2003          48,00              240,00                                               12/2003        14/01/2004             48,00              240,00
+01/2004       18/02/2004          48,00              240,00                                               02/2004        17/03/2004             48,00              240,00
+03/2004       15/04/2004          48,00              240,00                                               04/2004        18/05/2004             47,16              235,80            PREC-MENOR-MIN
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+10              113.33304.18-2                             RECOLHIMENTO                                   Contribuinte Individual               01/06/2004       31/08/2005
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+06/2004       15/10/2004          52,00              260,00                                               07/2004        15/10/2004             52,00              260,00
+08/2004       15/10/2004          52,00              260,00                                               09/2004        15/10/2004             52,00              260,00
+10/2004       22/11/2004          54,60              273,00                                               11/2004        14/12/2004             52,00              260,00
+12/2004       19/01/2005          52,00              260,00
+01/2005       31/03/2005          52,00              260,00                                               02/2005        31/03/2005             52,00              260,00
+03/2005       13/04/2005          52,00              260,00                                               04/2005        10/05/2005             52,00              260,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 8 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                           18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                            CPF:      095.080.821-00       Nome:                MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                         Nome da mãe:                  CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Contribuições
+Competência       Data Pgto.    Contribuição    Salário Contribuição         Indicadores                  Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+05/2005        14/06/2005         60,00               300,00                                              06/2005        08/07/2005             60,00              300,00
+07/2005        12/08/2005         60,00               300,00                                              08/2005        14/09/2005             60,00              300,00
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+11     203.19586.86-8                              AGRUPAMENTO DE CONTRATANTES/COOPERATIVAS                                            Contribuinte Individual     01/08/2009   31/08/2014
+Remunerações
+Competência                   Contrat./Cooperat.                          Estabelecimento                              Tomador                     Forma Prestação Serviço            Remuneração
+08/2009                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     697,46
+09/2009                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     697,46
+10/2009                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     697,46
+11/2009                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     697,46
+12/2009                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     697,46
+01/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+02/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+03/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+04/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+05/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+06/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+07/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 9 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                             18/05/2022 09:30:07
+Identificação do Filiado
+NIT:  113.33304.18-2                       CPF:            095.080.821-00     Nome:                  MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:         30/06/1954                                        Nome da mãe:                    CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Remunerações
+Competência                   Contrat./Cooperat.                          Estabelecimento                              Tomador                     Forma Prestação Serviço            Remuneração
+08/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+09/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+10/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+11/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+12/2010                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     765,00
+01/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     810,00
+02/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     810,00
+03/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+04/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+05/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+06/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+07/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+08/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+09/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+10/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+11/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+12/2011                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     817,46
+01/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+02/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+03/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 10 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                             18/05/2022 09:30:07
+Identificação do Filiado
+NIT:  113.33304.18-2                       CPF:            095.080.821-00     Nome:                  MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:         30/06/1954                                        Nome da mãe:                    CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Remunerações
+Competência                   Contrat./Cooperat.                          Estabelecimento                              Tomador                     Forma Prestação Serviço            Remuneração
+04/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+05/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+06/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+07/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+08/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+09/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+10/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+11/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+12/2012                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                     933,00
+01/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+02/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+03/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+04/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+05/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+06/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+07/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+08/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+09/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+10/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+11/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 11 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                      18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                          CPF:        095.080.821-00          Nome:             MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:         30/06/1954                                             Nome da mãe:                CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Remunerações
+Competência                   Contrat./Cooperat.                          Estabelecimento                              Tomador                     Forma Prestação Serviço            Remuneração
+12/2013                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+01/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.017,00
+02/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+03/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+04/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+05/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+06/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+07/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+08/2014                   11.027.895/0001-74                          11.027.895/0001-74                                                             Não Cooperado                    1.086,00
+Seq.          NIT                 NB                   Origem do Vínculo                                  Espécie                      Data Início         Data Fim                  Situação
+12    105.54429.48-6         1684008015                     Benefício                 42 - APOSENTADORIA POR TEMPO DE                  19/01/2015                                     ATIVO
+CONTRIBUICAO
+Remunerações
+Competência           Remuneração            Indicadores           Competência           Remuneração                Indicadores          Competência               Remuneração            Indicadores
+05/2022               1.623,41                                     04/2022                    1.623,41                                       03/2022               1.623,41
+02/2022               1.623,41                                     01/2022                    1.623,41
+12/2021               1.473,69                                     11/2021                    1.473,69                                       10/2021               1.473,69
+09/2021               1.473,69                                     08/2021                    1.473,69                                       07/2021               1.473,69
+06/2021               1.473,69                                     05/2021                    1.473,69                                       04/2021               1.473,69
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 12 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       18/05/2022 09:30:07
+Identificação do Filiado
+NIT:   113.33304.18-2                            CPF:   095.080.821-00            Nome:              MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:          30/06/1954                                           Nome da mãe:                 CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+03/2021               1.473,69                                    02/2021                     1.473,69                                       01/2021               1.473,69
+12/2020               1.397,53                                    11/2020                     1.397,53                                       10/2020               1.397,53
+09/2020               1.397,53                                    08/2020                     1.397,53                                       07/2020               1.397,53
+06/2020               1.397,53                                    05/2020                     1.397,53                                       04/2020               1.397,53
+03/2020               1.397,53                                    02/2020                     1.397,53                                       01/2020               1.397,53
+12/2019               1.337,61                                    11/2019                     1.337,61
+09/2018               1.293,26                                    08/2018                     1.293,26                                       07/2018               1.293,26
+06/2018               1.293,26                                    05/2018                     1.293,26                                       04/2018               1.293,26
+03/2018               1.293,26                                    02/2018                     1.293,26                                       01/2018               1.293,26
+12/2017               1.267,04                                    11/2017                     1.267,04                                       01/2017               1.267,04
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+13              113.33304.18-2                             RECOLHIMENTO                                   Contribuinte Individual               01/05/2017       31/12/2018           IREC-INDPEND
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+05/2017       05/11/2018          46,85              937,00          IREC-LC123, IREC-MEI                 06/2017        05/11/2018             46,85              937,00          IREC-LC123, IREC-MEI
+07/2017       05/11/2018          46,85              937,00          IREC-LC123, IREC-MEI                 08/2017        05/11/2018             46,85              937,00          IREC-LC123, IREC-MEI
+09/2017       05/11/2018          46,85              937,00          IREC-LC123, IREC-MEI                 10/2017        05/11/2018             46,85              937,00          IREC-LC123, IREC-MEI
+11/2017       05/11/2018          46,85              937,00          IREC-LC123, IREC-MEI                 12/2017        05/11/2018             46,85              937,00          IREC-LC123, IREC-MEI
+01/2018       05/11/2018          47,70              954,00          IREC-LC123, IREC-MEI                 02/2018        05/11/2018             47,70              954,00          IREC-LC123, IREC-MEI
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 13 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                           18/05/2022 09:30:07
+Identificação do Filiado
+NIT:  113.33304.18-2                             CPF:   095.080.821-00         Nome:                 MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:        30/06/1954                                          Nome da mãe:                   CARMEN CARVALHO REZENDE
+Relações Previdenciárias
+Contribuições
+Competência      Data Pgto.     Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+03/2018       05/11/2018          47,70              954,00          IREC-LC123, IREC-MEI                 04/2018        05/11/2018             47,70              954,00          IREC-LC123, IREC-MEI
+05/2018       05/11/2018          47,70              954,00          IREC-LC123, IREC-MEI                 06/2018        05/11/2018             47,70              954,00          IREC-LC123, IREC-MEI
+07/2018       05/11/2018          47,70              954,00          IREC-LC123, IREC-MEI                 08/2018        05/11/2018             47,70              954,00          IREC-LC123, IREC-MEI
+09/2018       05/11/2018          47,70              954,00          IREC-LC123, IREC-MEI                 10/2018        20/10/2021             47,70              954,00          IREC-LC123, IREC-MEI
+11/2018       20/12/2018          47,70              954,00          IREC-LC123, IREC-MEI                 12/2018        20/10/2021             47,70              954,00          IREC-LC123, IREC-MEI
+Legenda de Indicadores
+Indicador            Descrição                                                                          Indicador           Descrição
+ACNISVR             Acerto realizado pelo INSS                                                      IREC-INDPEND               Recolhimentos com indicadores/pendências
+IREC-LC123            Recolhimento no Plano Simplificado de Previdência Social                           IREC-MEI                Indica que a contribuição da competência foi recolhida
+(LC 123/2006)                                                                                              com código MEI
+IREM-INDPEND           Remunerações com indicadores/pendências                                       PREC-MENOR-MIN               Recolhimento abaixo do valor mínimo
+PREM-FVIN             Remuneração após o fim do vínculo
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 14 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                                         18/05/2022 09:30:07
+Identificação do Filiado
+NIT:  113.33304.18-2                    CPF:   095.080.821-00      Nome:                             MARCOS ANTONIO DE CARVALHO REZENDE
+Data de nascimento:      30/06/1954                                Nome da mãe:                               CARMEN CARVALHO REZENDE
+Você pode conferir a autenticidade do documento em
+https://meu.inss.gov.br/central/#/autenticidade
+com o código 220518CENTRAL-07Z-6P09
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.

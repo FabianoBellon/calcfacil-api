@@ -10,15 +10,21 @@ const router = express_1.default.Router();
 /**
  * Endpoint para upload e processamento de dados do CNIS.
  */
-router.post('/upload-cnis', uploadMiddleware_js_1.uploadFileMiddleware, async (req, res) => {
+router.post('/upload-cnis/:salaries?', uploadMiddleware_js_1.uploadFileMiddleware, async (req, res) => {
+    const { salaries } = req.params;
+    const userId = req.userId || 1; // Supondo que o middleware de autenticação adicione o userId aqui
     try {
         if (!req.file) {
             res.status(400).json({ error: 'Nenhum arquivo enviado.' });
             return;
         }
-        console.log(req.file);
-        const extractedData = await (0, cnisService_js_1.extractCNISData)(req.file.path); // Garantimos que req.file existe
-        res.json({ message: 'Dados extraídos com sucesso!', data: extractedData });
+        if (!userId) {
+            res.status(401).json({ error: 'Usuário não autenticado.' });
+            return;
+        }
+        const result = await (0, cnisService_js_1.extractCNISData)(req.file.path, userId);
+        //const result = await extractCNISData(req.file.path, '');
+        res.json({ message: result });
     }
     catch (error) {
         console.error('Erro ao processar o arquivo CNIS:', error);

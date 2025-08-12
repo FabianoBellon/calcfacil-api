@@ -1,0 +1,398 @@
+Página 1 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                            CPF:   926.452.321-91            Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+1               116.82291.22-1                            RECOLHIMENTO                                   Empregado Doméstico                   01/02/2004       29/02/2004           IREC-INDPEND
+Contribuições
+Competência       Data Pgto.    Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+02/2004        22/07/2004         48,00              244,27
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+2               116.82291.22-1                            RECOLHIMENTO                                   Empregado Doméstico                   01/06/2004       31/08/2004           IREC-INDPEND
+Contribuições
+Competência       Data Pgto.    Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+06/2004        30/07/2004         51,09              260,00                                               07/2004        01/11/2004             51,09              260,00
+08/2004        01/11/2004         51,09              260,00
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+3     203.73876.63-1    02.951.785/0001-03                 ANA MARIA DA COSTA SOARES                                                  Empregado ou Agente         11/10/2004                  04/2005
+Público
+Indicadores:  AEXT-VT, ACNISVR
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+12/2004                300,00
+01/2005                300,00                                     02/2005                      300,00                                        03/2005                300,00
+04/2005                300,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 2 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                         08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                            CPF:   926.452.321-91           Nome:               CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                          Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+4     203.73876.63-1    05.355.305/0001-30         H.M.C. - HOSPITAL E MATERNIDADE CLINICA DA                                         Empregado ou Agente         12/05/2006
+CRIANCA LTDA.                                                                Público
+Indicadores:  PEXT
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+5               116.82291.22-1                            RECOLHIMENTO                                   Empregado Doméstico                   01/08/2007       30/11/2007           IREC-INDPEND
+Contribuições
+Competência       Data Pgto.    Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+08/2007        11/12/2007         41,92              213,33                                               09/2007        11/12/2007             78,60              400,00
+10/2007        11/12/2007         78,60              400,00                                               11/2007        11/12/2007             52,40              266,66
+Seq.          NIT                 NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+6    116.82291.22-1        5235308723                     Benefício                31 - AUXILIO DOENCA PREVIDENCIARIO                 12/12/2007        04/05/2008                 CESSADO
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+7     116.82291.22-1    77.941.490/0070-87          GAZIN INDUSTRIA E COMERCIO DE MOVEIS E                                            Empregado ou Agente         19/05/2008   01/10/2008     10/2008
+ELETRODOMESTICOS S.A                                                               Público
+Indicadores:  AVRC-DEF
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 3 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:   926.452.321-91              Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+05/2008                178,00                                     06/2008                      475,00                                        07/2008                460,50
+08/2008                460,00                                     09/2008                      577,86                                        10/2008                153,33
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+8     116.82291.22-1    03.949.512/0001-97                    SECURITY FACILITIES LTDA                                                Empregado ou Agente         03/10/2008   10/12/2008     12/2008
+Público
+Indicadores:  AVRC-DEF
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+10/2008                411,83                                     11/2008                      441,25                                        12/2008                161,79
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+9     203.73876.63-1    03.790.896/0003-00                    MARTINS & MARTINS LTDA                                                  Empregado ou Agente         10/12/2009   25/01/2010     01/2010
+Público
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+12/2009                343,49
+01/2010                 32,90
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 4 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:   926.452.321-91              Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                  MARIA LURDES SABINO
+Relações Previdenciárias
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+10    203.73876.63-1        5390078574                     Benefício               91 - AUXILIO DOENCA POR ACIDENTE DO                 03/01/2010        20/01/2010                 CESSADO
+TRABALHO
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+11     203.73876.63-1    11.924.905/0001-74               ANDRE DIAS DA CONCEICAO COSTA                                                Empregado ou Agente         01/10/2010   01/11/2010     11/2010
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+10/2010                789,96                                     11/2010                       26,31
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+12     203.73876.63-1    05.352.601/0001-87         LEC JUNIOR FARMACIA DE MANIPULACAO LTDA                                            Empregado ou Agente         02/07/2011   14/09/2011     09/2011
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+07/2011                617,70                                     08/2011                      695,00                                        09/2011                322,00
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 5 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:   926.452.321-91              Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+13     203.73876.63-1    10.578.422/0001-00            GRANFRIO COMERCIO & SERVICOS LTDA                                               Empregado ou Agente         01/11/2011   12/12/2011     12/2011
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+11/2011                705,25                                     12/2011                      329,12
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+14     203.73876.63-1    03.324.225/0001-91         CENTRO SUL FARMACIA DE MANIPULACAO LTDA                                            Empregado ou Agente         01/02/2012   20/04/2012     04/2012
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+02/2012                880,00                                     03/2012                      888,60                                        04/2012                586,67
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+15     203.73876.63-1    24.746.687/0001-77           AGRA AGROINDUSTRIAL DE ALIMENTOS SA                                              Empregado ou Agente         11/07/2013   23/08/2013     08/2013
+Público
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 6 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:   926.452.321-91              Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+07/2013                542,40                                     08/2013                      327,90
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+16     203.73876.63-1    81.584.278/0040-61           COOPERATIVA AGROINDUSTRIAL COPAGRIL                                              Empregado ou Agente         02/10/2013   24/02/2014     02/2014
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+10/2013                961,62                                     11/2013                      807,13                                        12/2013                970,64
+01/2014                865,42                                     02/2014                      224,17
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+17     203.73876.63-1    05.961.960/0001-31                    SANDMANN & KUHN LTDA                                                    Empregado ou Agente         27/02/2014                  08/2015
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+02/2014                 71,96                                     03/2014                     1.278,40                                       04/2014               1.082,11
+05/2014               1.164,71                                    06/2014                      906,48                                        07/2014               1.184,86
+08/2014               1.079,99                                    10/2014                      890,27
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 7 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:   926.452.321-91              Nome:              CARMEM GISELE SABINO
+Data de nascimento:         08/07/1981                                            Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+02/2015               1.233,58                                    03/2015                     1.616,03                                       04/2015               1.295,32
+05/2015               1.493,80                                    06/2015                     1.396,82                                       07/2015               1.328,67
+08/2015               1.030,33
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+18    116.82291.22-1        6076171549                     Benefício               91 - AUXILIO DOENCA POR ACIDENTE DO                 01/09/2014        09/10/2014                 CESSADO
+TRABALHO
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+19    116.82291.22-1        6086252118                     Benefício                31 - AUXILIO DOENCA PREVIDENCIARIO                 15/11/2014        28/01/2015                 CESSADO
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+20    116.82291.22-1        1736228142                     Benefício                31 - AUXILIO DOENCA PREVIDENCIARIO                 30/08/2015        13/10/2015                 CESSADO
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+21    116.82291.22-1        6131431527                     Benefício                31 - AUXILIO DOENCA PREVIDENCIARIO                 14/12/2015        26/01/2016                 CESSADO
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 8 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:   926.452.321-91              Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+22     203.73876.63-1    05.334.049/0001-02               JEREMIAS GOMES VIEIRA E CIA LTDA                                             Empregado ou Agente         01/03/2016   05/05/2016     05/2016
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+03/2016               1.110,47                                    04/2016                      972,14                                        05/2016                166,94
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+23     203.73876.63-1    15.181.339/0001-09            AUTENTICA PROMOCAO DE VENDAS LTDA                                               Empregado ou Agente         04/11/2016   24/03/2017     03/2017
+Público
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+11/2016               1.085,44                                    12/2016                     1.206,04
+01/2017               1.206,04                                    02/2017                     1.245,00                                       03/2017                996,00
+Matrícula do           Tipo Filiado no
+Seq.         NIT             Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+24     203.73876.63-1    09.471.167/0001-05      SUL BRASIL INDUSTRIA E COMERCIO DE ARTIGOS DO                                         Empregado ou Agente         03/04/2017   04/05/2017     05/2017
+VESTUARIO EM GERAL LTDA                                                             Público
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 9 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                      08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                            CPF:   926.452.321-91             Nome:             CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                            Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração            Indicadores           Competência           Remuneração                Indicadores          Competência               Remuneração            Indicadores
+04/2017                999,00                                      05/2017                      82,36
+Seq.          NIT                 NB                   Origem do Vínculo                                  Espécie                      Data Início         Data Fim                  Situação
+25    116.82291.22-1         6201970103                     Benefício                31 - AUXILIO DOENCA PREVIDENCIARIO                11/09/2017        10/01/2018                 CESSADO
+Remunerações
+Competência           Remuneração            Indicadores           Competência           Remuneração                Indicadores          Competência               Remuneração            Indicadores
+01/2018                318,00
+12/2017                937,00
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+26     203.73876.63-1                              AGRUPAMENTO DE CONTRATANTES/COOPERATIVAS                                            Contribuinte Individual     01/02/2018   28/02/2018
+Indicadores:  IREM-INDPEND
+Remunerações
+Competência                 Contrat.               Estabelecimento                   Tomador                       Forma Prestação Serviço               Remuneração                 Indicadores
+02/2018          75.047.498/0003-09            75.047.498/0003-09                                                        Normal                          152,91                PREC-MENOR-MIN
+Seq.                   NIT                                 Origem do Vínculo                              Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+27               116.82291.22-1                             RECOLHIMENTO                                  Contribuinte Individual               01/11/2018       30/11/2018           IREC-INDPEND
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 10 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                            CPF:     926.452.321-91          Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Contribuições
+Competência       Data Pgto.    Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+11/2018        28/12/2018         47,70              954,00          IREC-MEI, IREC-LC123
+Seq.                   NIT                                Origem do Vínculo                               Tipo Filiado no Vínculo                Data Início       Data Fim             Indicadores
+28               116.82291.22-1                            RECOLHIMENTO                                   Contribuinte Individual               01/01/2019       31/03/2019           IREC-INDPEND
+Contribuições
+Competência       Data Pgto.    Contribuição    Salário Contribuição        Indicadores                   Competência       Data Pgto.     Contribuição       Salário Contribuição        Indicadores
+01/2019        07/02/2019         49,90              998,00          IREC-MEI, IREC-LC123                 02/2019        07/02/2019             49,90              998,00          IREC-MEI, IREC-LC123
+03/2019        20/03/2019         49,90              998,00          IREC-MEI, IREC-LC123
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+29     116.82291.22-1         11.130.959                 PARECIS MAQUINAS AGRICOLAS LTDA                               2-194           Empregado ou Agente         04/09/2020   17/12/2020     12/2020
+Público
+Indicadores:  IREM-INDPEND
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+09/2020               1.105,70                                    10/2020                     1.253,64                                       11/2020               1.283,06
+12/2020                546,98            PSC-MEN-SM-
+EC103
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 11 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                           CPF:      926.452.321-91          Nome:              CARMEM GISELE SABINO
+Data de nascimento:          08/07/1981                                           Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+30     116.82291.22-1         32.569.062                           JSS SERVICE LTDA                                     197            Empregado ou Agente         19/01/2021   23/02/2021     02/2021
+Público
+Indicadores:  IREM-INDPEND
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+01/2021                648,00            PSC-MEN-SM-              02/2021                      810,68            PSC-MEN-SM-
+EC103                                                                   EC103
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+31     116.82291.22-1         36.317.041                        WESLEY H. SILVA LTDA                                     8             Empregado ou Agente         01/08/2021   31/08/2021     08/2021
+Público
+Indicadores:  IREM-INDPEND
+Remunerações
+Competência           Remuneração            Indicadores          Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+08/2021               1.055,29           PSC-MEN-SM-
+EC103
+Matrícula do           Tipo Filiado no
+Seq.          NIT            Código Emp.                           Origem do Vínculo                                Trabalhador                    Vínculo          Data Início  Data Fim     Últ. Remun.
+32     116.82291.22-1         13.338.773                   MARTINS & MARTINS NETO LTDA                        SEMARTINSE00000000       Empregado ou Agente         09/12/2021                  12/2022
+000000001746                    Público
+Indicadores:  IREM-INDPEND
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 12 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                       08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:       926.452.321-91          Nome:              CARMEM GISELE SABINO
+Data de nascimento:         08/07/1981                                            Nome da mãe:                 MARIA LURDES SABINO
+Relações Previdenciárias
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+12/2021                711,73            PSC-MEN-SM-
+EC103
+01/2022                222,20            PSC-MEN-SM-              12/2022                       8,54             PSC-MEN-SM-
+EC103                                                                   EC103
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+33    116.82291.22-1        6366811281                     Benefício               91 - AUXILIO DOENCA POR ACIDENTE DO                 23/12/2021        23/02/2022                 CESSADO
+TRABALHO
+Remunerações
+Competência           Remuneração           Indicadores           Competência           Remuneração                 Indicadores          Competência               Remuneração            Indicadores
+01/2023               2.434,53
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+34    116.82291.22-1        7141140809                     Benefício                87 - AMP. SOCIAL PESSOA PORTADORA                                                              INDEFERIDO
+DEFICIENCIA
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+35    116.82291.22-1        6429470524                     Benefício                31 - AUXILIO DOENCA PREVIDENCIARIO                                                             INDEFERIDO
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 13 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                         08/01/2025 18:24:27
+Identificação do Filiado
+NIT:   116.82291.22-1                          CPF:    926.452.321-91            Nome:               CARMEM GISELE SABINO
+Data de nascimento:         08/07/1981                                           Nome da mãe:                  MARIA LURDES SABINO
+Relações Previdenciárias
+Seq.         NIT                  NB                  Origem do Vínculo                                   Espécie                      Data Início         Data Fim                  Situação
+36    116.82291.22-1        7178581590                     Benefício                              18 - AUXILIO INCLUSAO                                                            INDEFERIDO
+Valores Consolidados por Ano Civil
+Ano            Jan          Fev            Mar          Abr                Mai                   Jun          Jul          Ago                   Set           Out           Nov            Dez
+2020                                                                                                                                           1.105,70      1.253,64      1.283,06        546,98
+2021         648,00        810,68                                                                                        1.055,29                                                          711,73
+2022         222,20                                                                                                                                                                         8,54
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
+Página 14 de 14
+INSS
+CNIS - Cadastro Nacional de Informações Sociais
+Extrato Previdenciário                                                                                                  08/01/2025 18:24:27
+Identificação do Filiado
+NIT:  116.82291.22-1                           CPF:   926.452.321-91     Nome:                       CARMEM GISELE SABINO
+Data de nascimento:        08/07/1981                                    Nome da mãe:                         MARIA LURDES SABINO
+Legenda de Indicadores
+Indicador            Descrição                                                                          Indicador           Descrição
+ACNISVR            Acerto realizado pelo INSS                                                          AEXT-VT               Vínculo extemporâneo confirmado pelo INSS
+AVRC-DEF            Acerto confirmado pelo INSS                                                      IREC-INDPEND             Recolhimentos com indicadores/pendências
+IREC-LC123           Recolhimento no Plano Simplificado de Previdência Social                            IREC-MEI              Indica que a contribuição da competência foi recolhida
+(LC 123/2006)                                                                                             com código MEI
+IREM-INDPEND          Remunerações com indicadores/pendências                                               PEXT                Vínculo com informação extemporânea, passível de
+comprovação
+PREC-MENOR-MIN          Recolhimento abaixo do valor mínimo                                           PSC-MEN-SM-EC103            Pendência na competência em que o somatório dos
+salários de contribuição é menor que o mínimo.
+Competência pode ser passível de complementação,
+utilização ou agrupamento, de acordo com a EC
+103/2019.
+Você pode conferir a autenticidade do documento em
+https://meu.inss.gov.br/central/#/autenticidade
+com o código 250108RWLZ3HJDX83AO765
+O INSS poderá rever a qualquer tempo as informações constantes deste extrato, observados os arts.19 ao 19-F do RPS aprovado pelo Decreto 3.048/99.
+O segurado somente terá reconhecida como tempo de contribuição ao RGPS a competência cujo valor consolidado seja igual ou superior ao salário mínimo, sendo assegurados os ajustes de complementação, utilização
+ou agrupamento, conforme o caso, de acordo com o § 14 do art.195 da CF/1988 e art.29 da EC 103/2019.
